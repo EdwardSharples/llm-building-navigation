@@ -1,0 +1,161 @@
+agent,trial,seed,num_rooms,target_type,success,steps,rooms_visited
+heuristic,1,523942,10,bedroom,True,5,6
+heuristic,2,899348,10,bedroom,True,16,10
+heuristic,3,616807,10,office,True,8,8
+heuristic,4,915970,10,living room,True,15,10
+heuristic,5,555556,10,bedroom,True,2,3
+heuristic,6,56369,10,kitchen,True,13,10
+heuristic,7,275387,10,entrance,True,5,5
+heuristic,8,64387,10,garage,True,9,8
+heuristic,9,864876,10,garage,True,11,9
+heuristic,10,45318,10,bedroom,True,11,9
+heuristic,11,72994,10,bedroom,True,4,5
+heuristic,12,572953,10,entrance,True,8,7
+heuristic,13,152881,10,bedroom,True,11,9
+heuristic,14,115480,10,dining room,True,11,8
+heuristic,15,7558,10,office,True,7,7
+heuristic,16,589058,10,entrance,True,3,4
+heuristic,17,598708,10,kitchen,True,11,8
+heuristic,18,104459,10,living room,True,7,7
+heuristic,19,875315,10,dining room,True,13,10
+heuristic,20,935991,10,garage,True,9,8
+heuristic,21,35223,10,garage,True,9,8
+heuristic,22,38189,10,office,True,8,8
+heuristic,23,541026,10,living room,True,7,6
+heuristic,24,582325,10,kitchen,True,9,8
+heuristic,25,530874,10,dining room,True,11,9
+heuristic,26,667001,10,bathroom,True,9,8
+heuristic,27,412508,10,bedroom,True,11,9
+heuristic,28,124863,10,office,True,9,8
+heuristic,29,706844,10,living room,True,16,10
+heuristic,30,106966,10,office,True,12,9
+heuristic,31,893613,10,garage,True,16,10
+heuristic,32,215081,10,bathroom,True,12,9
+heuristic,33,98681,10,kitchen,True,2,3
+heuristic,34,65342,10,office,True,13,9
+heuristic,35,983469,10,living room,True,2,3
+heuristic,36,633005,10,kitchen,True,16,10
+heuristic,37,454021,10,entrance,True,12,9
+heuristic,38,175338,10,office,True,9,8
+heuristic,39,373080,10,bathroom,True,2,3
+heuristic,40,89227,10,garage,True,2,3
+heuristic,41,973851,10,kitchen,True,4,4
+heuristic,42,646137,10,bathroom,True,14,10
+heuristic,43,572252,10,office,True,3,4
+heuristic,44,508028,10,bedroom,True,11,9
+heuristic,45,899765,10,garage,True,13,10
+heuristic,46,135491,10,living room,True,5,5
+heuristic,47,131480,10,dining room,True,4,4
+heuristic,48,962842,10,garage,True,5,6
+heuristic,49,236066,10,dining room,True,11,8
+heuristic,50,444109,10,entrance,True,15,10
+heuristic,51,540103,10,garage,True,13,9
+heuristic,52,516502,10,living room,True,9,8
+heuristic,53,381198,10,living room,True,7,6
+heuristic,54,384366,10,entrance,True,11,8
+heuristic,55,347046,10,bathroom,True,14,10
+heuristic,56,456062,10,entrance,True,3,4
+heuristic,57,844052,10,office,True,11,9
+heuristic,58,773404,10,bathroom,True,7,7
+heuristic,59,39525,10,garage,True,11,9
+heuristic,60,221248,10,entrance,True,5,5
+heuristic,61,959288,10,bathroom,True,11,9
+heuristic,62,453372,10,office,True,2,3
+heuristic,63,732898,10,bathroom,True,2,3
+heuristic,64,785125,10,dining room,True,3,4
+heuristic,65,224334,10,kitchen,True,11,9
+heuristic,66,646942,10,living room,True,16,10
+heuristic,67,806231,10,bathroom,True,9,8
+heuristic,68,621010,10,entrance,True,7,6
+heuristic,69,450311,10,dining room,True,9,8
+heuristic,70,952883,10,dining room,True,14,9
+heuristic,71,131940,10,dining room,True,13,9
+heuristic,72,819330,10,kitchen,True,16,10
+heuristic,73,592775,10,entrance,True,3,4
+heuristic,74,908037,10,kitchen,True,9,8
+heuristic,75,109528,10,bedroom,True,6,6
+heuristic,76,829130,10,dining room,True,7,7
+heuristic,77,858498,10,bedroom,True,4,5
+heuristic,78,583277,10,living room,True,14,9
+heuristic,79,954428,10,bathroom,True,7,7
+heuristic,80,528040,10,kitchen,True,11,8
+llm,1,523942,10,bedroom,True,7,7
+llm,2,899348,10,bedroom,True,2,3
+llm,3,616807,10,office,True,8,8
+llm,4,915970,10,living room,True,3,4
+llm,5,555556,10,bedroom,True,2,3
+llm,6,56369,10,kitchen,True,9,8
+llm,7,275387,10,entrance,True,3,4
+llm,8,64387,10,garage,True,7,7
+llm,9,864876,10,garage,True,11,9
+llm,10,45318,10,bedroom,True,19,10
+llm,11,72994,10,bedroom,True,6,6
+llm,12,572953,10,entrance,True,4,5
+llm,13,152881,10,bedroom,True,7,7
+llm,14,115480,10,dining room,True,7,6
+llm,15,7558,10,office,True,11,8
+llm,16,589058,10,entrance,True,3,4
+llm,17,598708,10,kitchen,True,3,4
+llm,18,104459,10,living room,True,9,8
+llm,19,875315,10,dining room,True,11,9
+llm,20,935991,10,garage,True,9,8
+llm,21,35223,10,garage,True,5,6
+llm,22,38189,10,office,True,14,10
+llm,23,541026,10,living room,True,7,6
+llm,24,582325,10,kitchen,True,9,8
+llm,25,530874,10,dining room,True,11,9
+llm,26,667001,10,bathroom,True,7,7
+llm,27,412508,10,bedroom,True,7,7
+llm,28,124863,10,office,True,7,7
+llm,29,706844,10,living room,True,18,10
+llm,30,106966,10,office,True,4,5
+llm,31,893613,10,garage,True,8,6
+llm,32,215081,10,bathroom,True,12,9
+llm,33,98681,10,kitchen,True,2,3
+llm,34,65342,10,office,True,3,4
+llm,35,983469,10,living room,True,16,9
+llm,36,633005,10,kitchen,True,6,5
+llm,37,454021,10,entrance,True,4,5
+llm,38,175338,10,office,True,9,8
+llm,39,373080,10,bathroom,True,2,3
+llm,40,89227,10,garage,True,8,6
+llm,41,973851,10,kitchen,True,8,6
+llm,42,646137,10,bathroom,True,12,9
+llm,43,572252,10,office,True,11,7
+llm,44,508028,10,bedroom,True,5,6
+llm,45,899765,10,garage,True,9,8
+llm,46,135491,10,living room,True,5,5
+llm,47,131480,10,dining room,True,24,10
+llm,48,962842,10,garage,True,11,9
+llm,49,236066,10,dining room,True,3,4
+llm,50,444109,10,entrance,True,3,4
+llm,51,540103,10,garage,True,5,5
+llm,52,516502,10,living room,True,11,9
+llm,53,381198,10,living room,True,5,5
+llm,54,384366,10,entrance,True,5,5
+llm,55,347046,10,bathroom,True,4,5
+llm,56,456062,10,entrance,True,7,6
+llm,57,844052,10,office,True,11,9
+llm,58,773404,10,bathroom,True,7,7
+llm,59,39525,10,garage,True,7,7
+llm,60,221248,10,entrance,True,3,4
+llm,61,959288,10,bathroom,True,7,7
+llm,62,453372,10,office,True,16,10
+llm,63,732898,10,bathroom,True,2,3
+llm,64,785125,10,dining room,True,7,6
+llm,65,224334,10,kitchen,True,9,8
+llm,66,646942,10,living room,True,4,4
+llm,67,806231,10,bathroom,True,9,8
+llm,68,621010,10,entrance,True,7,6
+llm,69,450311,10,dining room,True,11,9
+llm,70,952883,10,dining room,True,8,6
+llm,71,131940,10,dining room,True,5,5
+llm,72,819330,10,kitchen,True,2,3
+llm,73,592775,10,entrance,True,3,4
+llm,74,908037,10,kitchen,True,9,8
+llm,75,109528,10,bedroom,True,6,6
+llm,76,829130,10,dining room,True,19,10
+llm,77,858498,10,bedroom,True,6,6
+llm,78,583277,10,living room,True,8,6
+llm,79,954428,10,bathroom,True,3,4
+llm,80,528040,10,kitchen,True,5,5
